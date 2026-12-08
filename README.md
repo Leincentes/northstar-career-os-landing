@@ -1,17 +1,23 @@
 # Northstar Career OS
 
-**Your personal job-search operating system.**
+**The SaaS job-search operating system for professionals.**
 
-Northstar brings your career profile, job discovery, matching, application materials,
-application tracking, and interview preparation into one place — with AI assistance
-you control.
+Northstar Career OS is a multi-tenant SaaS platform that helps job seekers run their
+entire search and application process in one workspace — career profile, job discovery,
+AI matching, application materials, pipeline tracking, and interview prep — with AI
+assistance you control.
 
 ![version](https://img.shields.io/badge/version-1.2.0-blue)
-![license](https://img.shields.io/badge/license-AGPL--3.0--only-green)
+![SaaS](https://img.shields.io/badge/platform-SaaS-8A2BE2)
 
 ---
 
-## What it does
+## Get started
+
+**[Start free →](https://northstar-customer-web.vercel.app)** — create your workspace
+and run your first job search in minutes.
+
+## What you get
 
 - **Discover jobs** across external boards and APIs (JSearch, Adzuna, Jobicy, Remotive)
   and company career pages (Greenhouse, Lever, Ashby — "Career Radar"), plus startup
@@ -29,29 +35,24 @@ you control.
 - **Interview prep**: question banks, per-company prep plans, and mock interviews
   grounded in your verified profile.
 
-## Live demo
+## Plans
 
-Try the customer app: **https://northstar-customer-web.vercel.app**
+| Plan | AI assistant | Job Search Assistant runs / 24h |
+|---|---|---|
+| **Free** | Off | 0 |
+| **Pro** | Included | 3 |
+| **Custom** | Included | Custom |
 
-## Architecture at a glance
+Plans and entitlements are managed per workspace — upgrade or downgrade anytime.
+
+## Platform
 
 Built on **Next.js 16 + TypeScript + Prisma + PostgreSQL 18** with row-level
 security (signed RLS workspace context), durable background jobs in PostgreSQL,
-and Vercel Cron triggers.
-
-Plans and entitlements (Free / Pro / Custom) control AI access and the Job Search
-Assistant run allowance.
-
-## Tech stack
+hosted on **Vercel** with cron-triggered workers.
 
 Next.js 16 · React 19 · TypeScript · Prisma · PostgreSQL 18 (RLS) · Better Auth ·
-Tailwind CSS · Vercel (hosting + cron) · Playwright (E2E)
-
-## Source code
-
-The full source lives in a private workspace repo
-([`Leincentes/northstar-career-os`](https://github.com/Leincentes/northstar-career-os)).
-This landing repo is the public introduction — issues and discussions welcome here.
+Tailwind CSS · Vercel · Playwright
 
 ## License
 
