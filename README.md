@@ -28,30 +28,19 @@ you control.
   notifications.
 - **Interview prep**: question banks, per-company prep plans, and mock interviews
   grounded in your verified profile.
-- **Platform console** for staff: customer management, plans & billing, usage metering,
-  audit log, AI control center, marketing, and support.
 
 ## Live demo
 
-| Surface | URL |
-|---|---|
-| Customer app | https://northstar-customer-web.vercel.app |
-| Backend API (health) | https://northstar-career-os.vercel.app/api/health |
-| Superadmin console | https://northstar-internal-console.vercel.app |
+Try the customer app: **https://northstar-customer-web.vercel.app**
 
 ## Architecture at a glance
 
-Multi-tenant SaaS on **Next.js 16 + TypeScript + Prisma + PostgreSQL 18** with
-row-level security (signed RLS workspace context), durable background jobs in
-PostgreSQL, and Vercel Cron triggers. Three deployable surfaces from one monorepo:
-
-- `apps/customer-web` — the job-seeker app
-- `apps/internal-console` — the platform staff console
-- root app — backend API, auth, cron, and workers
+Built on **Next.js 16 + TypeScript + Prisma + PostgreSQL 18** with row-level
+security (signed RLS workspace context), durable background jobs in PostgreSQL,
+and Vercel Cron triggers.
 
 Plans and entitlements (Free / Pro / Custom) control AI access and the Job Search
-Assistant run allowance; the superadmin console owns plans, subscriptions, and
-workspace grants.
+Assistant run allowance.
 
 ## Tech stack
 
